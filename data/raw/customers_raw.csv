@@ -1,0 +1,13 @@
+customer_id,city,monthly_spend,churned
+101,Mumbai,2500.50,0
+102,Delhi,1800.75,0
+103,Mumbai,3200.00,1
+104,Bangalore,2100.25,0
+105,Delhi,1500.00,0
+106,Mumbai,2800.50,0
+107,Bangalore,1900.75,1
+108,Chennai,1600.00,0
+109,Delhi,2200.25,0
+110,Bangalore,2400.50,0
+111,Mumbai,2900.00,1
+112,Chennai,1700.75,0
